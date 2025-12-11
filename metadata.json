@@ -1,0 +1,5 @@
+{
+  "name": "Maintenance Repair Tracker",
+  "description": "A comprehensive maintenance request system with a requester portal and an admin dashboard for technicians.",
+  "requestFramePermissions": []
+}
